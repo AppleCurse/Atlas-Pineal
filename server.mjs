@@ -28,7 +28,7 @@ const SECURITY_HEADERS = {
   'X-Content-Type-Options': 'nosniff',
   'Referrer-Policy': 'no-referrer',
   'Permissions-Policy': 'camera=(), microphone=(), geolocation=()',
-  'Content-Security-Policy': "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"
+  'Content-Security-Policy': "default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com; media-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'"
 };
 
 const server = http.createServer((req, res) => {
@@ -71,12 +71,12 @@ async function handleRequest(req, res) {
   try {
     stats = await fs.promises.stat(filePath);
   } catch {
-    sendText(res, 404, 'Not found');
+    await sendNotFound(res);
     return;
   }
 
   if (!stats.isFile()) {
-    sendText(res, 404, 'Not found');
+    await sendNotFound(res);
     return;
   }
 
@@ -158,6 +158,22 @@ function pipeFile(filePath, options, res) {
     }
   });
   stream.pipe(res);
+}
+
+async function sendNotFound(res) {
+  const notFoundPath = path.join(PUBLIC_DIR, '404.html');
+  try {
+    const body = await fs.promises.readFile(notFoundPath);
+    res.writeHead(404, {
+      ...SECURITY_HEADERS,
+      'Content-Type': 'text/html; charset=utf-8',
+      'Content-Length': body.length,
+      'Cache-Control': 'no-store'
+    });
+    res.end(body);
+  } catch {
+    sendText(res, 404, 'Not found');
+  }
 }
 
 function sendText(res, statusCode, message) {

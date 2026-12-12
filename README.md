@@ -1,103 +1,66 @@
-# Atlas Pineal · Digital Exposure Intelligence
-> **“Dijital dünya hafıza değil, kayıt sistemidir. Her tıklama kaydedilir. Atlas Pineal der ki: Siz yöneteceksiniz. Merkezde hiç kapanmayan EPİFİZ GÖZÜ var.”**
+# Atlas Pineal — Dijital Maruziyet ve İtibar Gözlemevi Portalı
 
-Atlas Pineal; bireyler ve kurumlar için **hedef istihbaratı**, **adli risk radarı**, **dijital iz silme (KÜL)** ve **yeni kimlik inşası (SEDEF)** süreçlerini kamuya sunan resmî vitrin, anlatı ve özel hizmet portalıdır.
+> **"İnternette senin adın geçen ne var, kim ne bırakmış — öğren ve sil."**
+> Türkiye'de açık kaynak istihbaratı ve KVKK'ya dayalı dijital itibar temizliği yapan bir platform.
 
----
+Atlas Pineal; bireyler ve kurumlar için **hedef istihbaratı**, **risk radarı**, **dijital iz silme (KÜL)** ve **itibar inşası (SEDEF)** hizmetlerini anlatan, hizmet sözleşmesi ve KVKK aydınlatma metniyle birlikte çalışan resmî vitrin portalıdır.
 
-## 1. Atlas Pineal Nedir ve Ne İçin Vardır?
-
-İnternet çağında bir insanın ya da kurumun dijital ayak izi; parçalanmış veritabanlarında, unutulmuş profillerde, yanıltıcı arama sonuçlarında ve doğrulanmamış kayıtlarda dağınık halde bulunur. Çoğu zaman bu kayıtlar eski, bağlamından koparılmış veya tamamen başka bir adaşa aittir.
-
-**Atlas Pineal bu kaosu dört temel hizmet kapısıyla çözer:**
-
-1. **Hedef ve Hesap İstihbaratı:** Bir hesabı veya şahsı 360° açık kaynaklardan (OSINT) çözün. Gerçek kimlik, gizlenen ilgi alanları, hassasiyet ve sürtünme noktaları ve muhatabın savunmasını düşüren ilk temas köprüsü.
-2. **Kiminle Karşı Karşıyasınız? (Risk Radarı):** Ortaklık, evlilik, iş anlaşması veya yatırım öncesi sahte takipçiyi, bot ağlarını, sirkadiyen uyku/lokasyon ritmini ve sahnelenen vitrin çelişkilerini belgeler.
-3. **Dijital Kül: İzi Silme & Unutulma (`PROTOKOL 02: KÜL`):** Kendi bütün varlığınızı internetten silmek isteyebilirsiniz. Arama motorlarından, eski forumlardan ve sızıntı havuzlarından yasal ve teknik yollarla verileri kökünden söndürün.
-4. **Dijital Sedef: Yeni Kişilik & İtibar İnşası (`PROTOKOL 03: SEDEF`):** Geçmişi arkada bırakın. İnternette hakkınızda yalnızca saygın, güçlü ve hedefinize uygun profesyonel kayıtların çıkacağı sarsılmaz bir itibar kalkanı kurun.
+Bu depo **tarama yapmaz, veri toplamaz**. İşlemler pineal-epifiz motorunda çalışır; buradaki site yalnızca tanıtım, kapsam, fiyat ve başvuru yüzeyidir.
 
 ---
 
-## 2. Pineal Ekosistemindeki Konumu (Mimari Ayrım)
+## 1. Sayfalar
 
-Atlas Pineal, bağımsız ama birbiriyle konuşan üç ayaklı Pineal altyapısının **kamusal vitrin ve anlatı katmanıdır**:
+| Yol | İçerik |
+|---|---|
+| / | Ana sayfa: konumlandırma, dört hizmet, dört adım, üç protokol, etik şapka, kapsam dışı listesi, fiyat paketleri, KVKK özeti, iletişim, gösterim terminali, SSS |
+| /basin-kiti.html | Basın kiti: üç cümlelik konumlandırma, ne yapıyoruz / neyi asla yapmayız, kurucu, iki anonim vaka, üç ölçülebilir veri, fiyat aralığı, yedi haber açısı, medya iletişimi |
+| /kvkk-aydinlatma.html | KVKK aydınlatma metni taslağı (veri sorumlusu, amaç, hukuki sebep, saklama, aktarım, ilgili kişinin hakları) |
+| /404.html | Markalı 404 sayfası |
+| /robots.txt, /sitemap.xml | Arama motoru dosyaları |
+| /favicon.svg | Site ikonu |
 
-```mermaid
-flowchart TD
-    subgraph PORTAL["1. ATLAS PINEAL (Bu Depo)"]
-        A1["Kamusal Hizmet ve İstihbarat Portalı"]
-        A2["Metodoloji & Protokol Anlatısı (İZ · KÜL · SEDEF)"]
-        A3["Sıfır Bağımlılıklı Güvenli Web Sunucusu"]
-    end
+## 2. Çalıştırma
 
-    subgraph ENGINE["2. PINEAL EPIFIZ (Merkezi Operasyon Motoru)"]
-        E1["12 Bilişsel Analiz Ajanı"]
-        E2["7 Deterministik Dalga Motoru (Frequency, Seismos, Void...)"]
-        E3["OSINT & Adli Kanıt Grafı (SHA-256 Mühür)"]
-    end
+    npm start            # node server.mjs -> http://localhost:3000
+    # veya
+    docker compose up -d
 
-    subgraph MOBILE["3. PINEAL ANDROID COMPANION (Saha Terminali)"]
-        M1["Mobil Jetpack Compose Arayüzü"]
-        M2["Çevrimdışı Room DB & Telemetri"]
-        M3["Saha İçi Hedef Girişi & Aspasia Diyaloğu"]
-    end
+Sıfır dış bağımlılık: harici NPM paketi yoktur, npm install gerekmez.
 
-    PORTAL -.->|"Metodolojik Çerçeve"| ENGINE
-    MOBILE <==>|"Mobil API Köprüsü"| ENGINE
-```
+## 3. Doldurulması gereken yer tutucular
 
-* **Atlas-Pineal (Bu Depo):** Ürünün felsefesini, özel hizmet kapılarını ve protokollerini anlatan; tarama başlatmayan, veri toplamayan, tamamen güvenli statik gözlem portalıdır.
-* **[pineal-epifiz](https://github.com/AppleCurse/pineal-epifiz):** Tüm ağır taramaların, 12 uzman ajanın, psikolojik profillemenin, görsel adli analizin ve kanıt zincirinin çalıştığı asıl operasyonel motordur.
-* **[pineal-android-companion](https://github.com/AppleCurse/pineal-android-companion):** Saha operatörünün cebinde taşıdığı Android istemcisidir.
+Sayfalardaki köşeli parantez içindeki alanlar şu an doldurulmamış durumdadır:
 
----
+| Dosya | Yer tutucu |
+|---|---|
+| public/index.html | e-posta, telefon / WhatsApp, çalışma saatleri, veri sorumlusu / unvan, saklama süresi, fiyat-pilot, fiyat-ozel, fiyat-surekli |
+| public/basin-kiti.html | kurucu-foto, kurucu-ad, kurucu-unvan, kurucu-ozet, kurucu-iletisim, vaka1-*, vaka2-*, veri-1..3, fiyat-araligi, medya-e-posta, medya-telefon, guncelleme-tarihi |
+| public/kvkk-aydinlatma.html | veri-sorumlusu, veri-sorumlusu-iletisim, saklama-suresi, guncelleme-tarihi |
 
-## 3. Üç Temel Protokol: İZ · KÜL · SEDEF
+Formun çalışması için public/index.html içindeki data-contact-email değeri gerçek adresle değiştirilmelidir; değer boşsa form uyarı gösterir.
 
-### 🔍 PROTOKOL 01: İZ (Harita, İstihbarat & Doğrulama)
-* **Kendi dijital izinizi görün ya da hedefi analiz edin:** Arama motorları, kamusal kayıtlar, resmî siciller ve sosyal platformlardaki veriler URL ve erişim tarihiyle haritalandırılır.
-* **Sınır:** Yalnızca açık kaynak verisi incelenir. İsim benzerliği tek başına eşleşme sayılmaz; bağlam ve bağımsız teyit aranır.
+## 4. Yayın (Vercel) notu
 
-### 🔥 PROTOKOL 02: KÜL (Düzeltme, Silme ve Unutulma)
-* **Kaynağında düzeltme ve silme:** Hatalı, yanıltıcı veya süresi dolmuş veriler sihirli bir biçimde "yok edilmez"; hukuki ve resmî kanallardan (KVKK/GDPR, arama motoru kaldırma talepleri, içerik sağlayıcı bildirimleri) talep süreci başlatılır.
-* **Sınır:** Talep gönderilmiş olması içeriğin silindiği anlamına gelmez; sonuç bizzat kaynağında doğrulanmadan "temizlendi" denmez.
+Üretim ortamı Vercel üzerinden sunulmaktadır. Site başlıkları Vercel panelinde tanımlıdır; server.mjs içindeki SECURITY_HEADERS ile birebir aynı tutulmalıdır.
 
-### 🛡️ PROTOKOL 03: SEDEF (Güçlendirme & Yeniden İnşa)
-* **Yeni bir insan veya sarsılmaz bir itibar:** Sahte kimlik veya manipülasyon değil; bireyin/kurumun kendi kontrolündeki resmî kanallarda doğru ve eksiksiz bilgiyi inşa ederek gelecekteki itibar saldırılarına karşı doğal bir kalkan oluşturmasıdır.
+Paneldeki **Content-Security-Policy** başlığında yazı tipleri için izin verilmelidir:
 
----
+    style-src 'self' https://fonts.googleapis.com;
+    font-src  'self' https://fonts.gstatic.com;
 
-## 4. Epistemik Dürüstlük İlkeleri
+Bu olmadan Cinzel / JetBrains Mono yüklenmez. server.mjs bu değerleri içerir; paneldeki başlık da aynı olacak şekilde güncellenmelidir.
 
-* **Hedef Rıza Kapısı Yoktur:** Kamuya açık profillerin ve dijital ayak izlerinin incelenmesinde hedef rızası aranmaz; yetki ve sorumluluk operatöründedir.
-* **Şifre Kırma / Hackleme Yapılmaz:** Sistem hacker aracı değildir. Kapalı hesaplara sızmaz, dedikodu toplamaz. Yalnızca açık kaynakları (OSINT) inceler ve matematiksel olarak ölçer.
-* **TEK Kırmızı Çizgi (18 Yaş Altı):** 18 yaşından küçük hiçbir çocuk istihbarat ve analiz konusu olamaz (`MinorGate`).
-* **Sıfır Halüsinasyon:** Veri yoksa "bilmiyorum" der; her iddianın arkasına kriptografik kanıt koyar.
+## 5. Etik çerçeve
 
----
+Sitedeki iddialar üç başlıkta denetlenir ve etik şapka sayfasında birebir gösterilir:
 
-## 5. Kurulum ve Çalıştırma
+- **Yeşil** — açık kaynak tarama, KVKK dilekçesi, içerik silme talebi, dizinden çıkarma, itibar içeriği, ön araştırma, kanıt dosyası.
+- **Sarı** — şartla söylenir: kapalı hesap (görünür kısım), sızıntı veri tabanı (orijinal kaynak değil), mahkemede delil (bilirkişi takdirine bağlı), tam silinme (kaynağa göre), yapay zekâ (karar verici değil).
+- **Kırmızı** — asla: şifre kırma, kapalı profile sızma, %100 silinir, kesin sonuç garantisi, herkesi buluruz, sahte yorum, 18 yaş altı araştırması.
 
-Atlas Pineal web yüzeyi sıfır dış bağımlılıkla (harici NPM paketine veya üçüncü taraf kütüphaneye ihtiyaç duymadan) çalışacak şekilde tasarlanmıştır.
-
-```bash
-# Depoyu klonlayın
-git clone https://github.com/AppleCurse/Atlas-Pineal.git
-cd Atlas-Pineal
-
-# Sunucuyu başlatın (port varsayılan: 3000)
-npm start
-# veya doğrudan:
-node server.mjs
-```
-Tarayıcınızda `http://localhost:3000` adresine gidin.
-
-### Docker ile Çalıştırma:
-```bash
-docker compose up -d
-```
-
----
+Sayısal iddialar kaynaktan gelir: ajan ve dalga motoru sayıları pineal-epifiz deposunun agent_core dizini ve README dosyasıyla eşleşir.
 
 ## 6. Lisans
-Bu proje [Apache 2.0](LICENSE) lisansı altında korunmaktadır.
+
+Apache License 2.0 — bkz. LICENSE.
