@@ -1045,6 +1045,9 @@ body {
   position:relative; padding-left:16px; font-size:.85rem; color:var(--text-dim); line-height:1.55; margin-bottom:5px;
 }
 .scope-list li::before{ content:"·"; position:absolute; left:4px; color:var(--brass); font-weight:700; }
+.scope-list li strong{ color:var(--brass-bright); font-weight:600; }
+.scope-list li.dur strong{ color:var(--cyan); }
+.scope-list li.dur{ color:var(--text-primary); }
 
 /* --- Adımlar --- */
 .steps{ list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; counter-reset:step; }
