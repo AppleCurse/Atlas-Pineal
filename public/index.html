@@ -4,225 +4,491 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050403">
-  <meta name="description" content="Atlas Pineal — Kişiler ve kurumlar için kanıta dayalı hedef istihbaratı, risk radarı, dijital iz silme (KÜL) ve yeni itibar inşası (SEDEF) portalı.">
-  <title>ATLAS PINEAL — Pineal Observatory // Özel Dijital İstihbarat</title>
+  <title>Atlas Pineal — İnternetteki kayıtlarını gör, düzelt, yeniden kur</title>
+  <meta name="description" content="Türkiye'de açık kaynak istihbaratı ve KVKK'ya dayalı dijital itibar temizliği yapan platform. Açık kaynak tarama, KVKK başvuru dilekçesi hazırlama, içerik silme talebi, arama motoru dizinden çıkarma, itibar içeriği ve ön araştırma.">
+  <link rel="canonical" href="https://www.pinealgland.com.tr/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Atlas Pineal">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:url" content="https://www.pinealgland.com.tr/">
+  <meta property="og:title" content="Atlas Pineal — İnternetteki kayıtlarını gör, düzelt, yeniden kur">
+  <meta property="og:description" content="Açık kaynak istihbaratı ve KVKK'ya dayalı dijital itibar temizliği. Her bulgu ekran görüntüsü, URL, zaman damgası ve SHA-256 ile mühürlenir.">
+  <meta property="og:image" content="https://www.pinealgland.com.tr/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Atlas Pineal — İnternetteki kayıtlarını gör, düzelt, yeniden kur">
+  <meta name="twitter:description" content="Açık kaynak istihbaratı ve KVKK'ya dayalı dijital itibar temizliği.">
+  <meta name="twitter:image" content="https://www.pinealgland.com.tr/hero.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
   <script src="/app.js" defer></script>
 </head>
 <body>
-  <!-- CRT Scanlines & Atmospheric Vignette -->
   <div class="scanlines" aria-hidden="true"></div>
   <div class="vignette" aria-hidden="true"></div>
 
-  <!-- Header -->
+  <a class="skip-link" href="#main">İçeriğe geç</a>
+
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Atlas Pineal Gözlemevi Ana Sayfa">
-        <span class="brand-eye" aria-hidden="true">👁</span>
+      <a class="brand" href="#top" aria-label="Atlas Pineal ana sayfa">
+        <span class="brand-eye" aria-hidden="true">&#128065;</span>
         <span class="brand-copy">
-          <span class="brand-name">ATLAS <b>EPİFİZ</b></span>
-          <span class="brand-caption">PINEAL OBSERVATORY // ÖZEL DİJİTAL İSTİHBARAT</span>
+          <span class="brand-name">ATLAS <b>EP&#304;F&#304;Z</b></span>
+          <span class="brand-caption">PINEAL OBSERVATORY</span>
         </span>
       </a>
 
-      <nav class="primary-nav" id="primary-nav" aria-label="Ana Gezinme">
-        <a href="#observatory">Gözlemevi</a>
-        <a href="#services">Dört Hizmet Konsolu</a>
-        <a href="#protocols">Üç Protokol (İZ·KÜL·SEDEF)</a>
-        <a href="#terminal-section">Canlı Terminal</a>
-        <a href="#constitution">İlkeler</a>
-        <a href="#faq">Sık Sorulanlar</a>
-        <a class="button-cockpit-nav" href="https://github.com/AppleCurse/pineal-epifiz" target="_blank" rel="noopener">PINEAL CORE (GitHub) ↗</a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menüyü aç/kapat">
+        <span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Ana gezinme">
+        <a href="#ne-yapiyoruz">Hizmetler</a>
+        <a href="#nasil">Nasıl çalışıyor</a>
+        <a href="#protokoller">Protokoller</a>
+        <a href="#etik">Etik şapka</a>
+        <a href="#kapsam">Kapsam</a>
+        <a href="#fiyat">Fiyat</a>
+        <a href="#iletisim">İletişim</a>
+        <a href="/basin-kiti.html">Basın kiti</a>
+        <a class="button-cockpit-nav" href="https://github.com/AppleCurse/pineal-epifiz" target="_blank" rel="noopener">PINEAL CORE (GitHub) &#8599;</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <!-- HERO: The Grand Steampunk Cathedral & Epifiz Gözü -->
     <section class="hero" id="top">
       <div class="container">
-        
-        <!-- Arch Plaque -->
         <div class="hero-arch-badge">
-          <span class="brass-ribbon">✦ ATLAS EPİFİZ ✦ PINEAL OBSERVATORY ✦</span>
+          <span class="brass-ribbon">&#10022; ATLAS EP&#304;F&#304;Z &#10022; PINEAL OBSERVATORY &#10022;</span>
         </div>
 
-        <!-- Cathedral Master Visual Stage -->
         <div class="hero-backdrop-wrap" id="observatory">
-          <img 
-            src="/hero.jpg" 
-            alt="Atlas Epifiz Steampunk Gözlemevi Katedrali ve Merkezdeki Epifiz Gözü" 
-            class="hero-backdrop-img"
-            onerror="this.src='/eye.jpg'"
-          >
+          <img src="/hero.jpg" alt="Atlas Pineal gözlemevi görseli: merkezde bir göz ve çevresinde pirinç plakalar" class="hero-backdrop-img" id="hero-img">
           <div class="hero-img-overlay"></div>
           <div class="hero-visual-caption">
-            <span>MERKEZDE HİÇ KAPANMAYAN EPİFİZ GÖZÜ // OPERATÖR KÖPRÜSÜ</span>
+            <span>MERKEZDE H&#304;K KAPANMAYAN EP&#304;F&#304;Z G&#214;Z&#220; // OPERAT&#214;R K&#214;PR&#220;S&#220;</span>
           </div>
         </div>
 
-        <!-- The 5 Gilded Rings Ribbon -->
-        <div class="five-rings-strip" aria-label="Beş Temel Disiplin Halkası">
-          <div class="ring-node"><span>01</span> KAYNAK</div>
-          <div class="ring-dot">✦</div>
-          <div class="ring-node"><span>02</span> KORELASYON</div>
-          <div class="ring-dot">✦</div>
-          <div class="ring-node"><span>03</span> ANALİZ</div>
-          <div class="ring-dot">✦</div>
-          <div class="ring-node"><span>04</span> DOĞRULAMA</div>
-          <div class="ring-dot">✦</div>
-          <div class="ring-node"><span>05</span> BAĞLAM</div>
+        <div class="one-liner" id="oneliner">
+          <p class="one-liner-label">BİR C&#220;MLEDE</p>
+          <p class="one-liner-text">Türkiye&#8217;de aç&#305;k kaynak istihbarat&#305; ve KVKK&#8217;ya dayal&#305; dijital itibar temizli&#287;i yapan bir platform.</p>
         </div>
 
-        <!-- Manifesto Headline -->
         <h1 class="hero-main-title">
-          Dijital dünya hafıza değil,<br>
-          <span>kayıt sistemidir.</span>
+          İnternette senin ad&#305;n ge&#231;en ne var,<br>
+          <span>kim ne b&#305;rakm&#305;&#351; &#8212; &#246;ğren ve sil.</span>
         </h1>
 
-        <!-- Manifesto Lead -->
-        <div class="hero-manifesto-quote">
-          O kayıtlara her an tıklanıyor. <strong>Atlas Pineal</strong> diyor ki: <em>Kayıtları siz yöneteceksiniz.</em>
-          Merkezde hiç kapanmayan <strong>Epifiz Gözü</strong> var. Bir hesabı çözmek, bir şahsın gerçek geçmiş riskini görmek, internetteki bütün varlığını silmek ya da sıfırdan yeni ve lekesiz bir kişilik inşa etmek isteyenler için arka planda 12 uzman saha ajanı ve 7 dalga motoruyla çalışan devasa <a href="https://github.com/AppleCurse/pineal-epifiz" target="_blank" rel="noopener">Pineal Epifiz</a> motoru çalışır.
-        </div>
+        <p class="hero-manifesto-quote">
+          Dijital d&#252;nya haf&#305;za de&#287;il, kay&#305;t sistemidir. Bu kay&#305;tlar&#305; okuyan, hatalar&#305; d&#252;zelten ve itibar&#305;n&#305; yeniden kuran
+          operasyon ekibiyle &#231;al&#305;&#351;&#305;yoruz. &#220;st&#252;ndeki <strong>Pineal Epifiz</strong> motoru, a&#351;a&#287;&#305;daki
+          <a href="https://github.com/AppleCurse/pineal-epifiz" target="_blank" rel="noopener">a&#231;&#305;k kaynak motoru</a> &#252;zerinde &#231;&#305;&#351;&#305;yor.
+        </p>
 
-        <!-- Action Row -->
         <div class="hero-actions-center">
-          <a class="console-btn btn-large" href="#services">DÖRT HİZMET KONSOLUNU AÇ ↓</a>
+          <a class="console-btn btn-large" href="#ne-yapiyoruz">Hizmetleri incele &darr;</a>
+          <a class="button-listen" href="#iletisim">&#220;nceleme talep et</a>
           <button class="button-listen" id="listen-overview" type="button" aria-pressed="false">
-            <span class="listen-icon" aria-hidden="true">▶</span>
-            <span id="listen-label">Manifestoyu Dinle (Sesli)</span>
+            <span class="listen-icon" aria-hidden="true">&#9654;</span>
+            <span id="listen-label">Bu sayfay&#305; dinle</span>
           </button>
         </div>
         <p class="audio-status" id="speech-status" role="status" aria-live="polite"></p>
 
-        <!-- The 3 Holographic Data Cores -->
-        <div class="observatory-triad-strip">
-          <div class="triad-cell cell-gold">
-            <div class="cell-icon">⚡</div>
-            <h3>Altın Frekans Alanı</h3>
-            <p><strong>7 Dalga Motoru:</strong> Frequency, Seismos, Void, Strata, Gravity, Pulse, Key. Saf matematiksel zaman serisi analizi; sıfır halüsinasyon, sıfır temelsiz iddia.</p>
-          </div>
-          <div class="triad-cell cell-brain">
-            <div class="cell-icon">🧠</div>
-            <h3>Kozmik Epifiz Beyin</h3>
-            <p><strong>Bilişsel & Psikolojik Profil:</strong> Muhatabın savunmasını düşüren sirkadiyen paylaşım ritmi, bilişsel zafiyetler ve ilk teması kuran stratejik köprü.</p>
-          </div>
-          <div class="triad-cell cell-cyan">
-            <div class="cell-icon">🕸</div>
-            <h3>Siyan Nöral Ağ</h3>
-            <p><strong>12 Saha Ajanı:</strong> 360° açık kaynak (OSINT) keşfi, bot/gerçeklik testi ve her bulguyu SHA-256 damgasıyla adli olarak mühürleyen kanıt zinciri.</p>
-          </div>
-        </div>
-
+        <ul class="trust-line">
+          <li>Yaln&#305;zca herkese a&#231;&#305;k kaynaklar</li>
+          <li>&#350;ifre k&#305;rma, kapal&#305; hesap eri&#351;imi yok</li>
+          <li>18 ya&#351; alt&#305; ara&#351;t&#305;rmas&#305; yok</li>
+          <li>Her bulgu SHA-256 ile m&#252;h&#252;rlenir</li>
+        </ul>
       </div>
     </section>
 
-    <!-- 4 SERVICES / CONSOLE BRIDGE -->
-    <section class="consoles-section" id="services">
+    <section class="plain-section" id="ne-yapiyoruz">
       <div class="container">
-        
         <div class="section-head">
-          <p class="section-kicker">✦ OPERATÖR KÖPRÜSÜ // DÖRT HİZMET KAPISI ✦</p>
-          <h2 class="section-title">İnternetteki Kaosu <span>Dört Konsolla</span> Yönetiyoruz.</h2>
-          <p class="section-desc">Bizden doğrudan özel hizmet alabilirsiniz. İhtiyacınız olan konsolu seçin, verinizi girin veya doğrudan analiz talebinde bulunun.</p>
+          <p class="section-kicker">&#10022; D&#214;RT H&#304;ZMET &#10022;</p>
+          <h2 class="section-title">Ne yap&#305;yoruz</h2>
+          <p class="section-desc">&#304;>&#305;yle ba&#351;layan d&#246;rt i&#351;. Her biri i&#231;in ne yapt&#305;&#287;&#305;m&#305;z&#305;, neyi yapmad&#305;&#287;&#305;m&#305;z&#305; ve ne kadar s&#252;rd&#252;&#287;&#252; &#246;l&#252;&#287;&#252; a&#231;&#305;k&#305; yaz&#305;l&#305;d&#305;r.</p>
         </div>
 
-        <div class="consoles-grid">
-          
-          <!-- KONSOL 01 -->
-          <article class="console-terminal" id="console-target">
-            <div class="console-topbar">
-              <span class="console-id">KONSOL 01 // İSTİHBARAT</span>
-              <span class="console-badge">360° OSINT</span>
-            </div>
-            <h3>Hedef & Hesap İstihbaratı</h3>
-            <p class="console-tagline">Bir hesabı veya kişiyi açık kaynaklardan köküne kadar çözün.</p>
-            <p>Muhatabın gerçek kimliği, gizlenen ilgi alanları, zafiyetleri, hassasiyet ve sürtünme noktaları ve savunmasını düşüren 3 hamleli ilk temas köprüsü. Karşı taraf masaya oturduğunda elinde ne olduğunu önceden bilin.</p>
-            
-            <form class="console-input-row" onsubmit="handleConsoleSubmit(event, 'target')">
-              <input type="text" class="console-input" id="input-target" placeholder="Örn: @kullanici veya profil linki..." required>
-              <button type="submit" class="console-btn">İSTİHBARAT BAŞLAT ↗</button>
-            </form>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-tag">Hizmet 01 &#183; &#304;ST&#304;HABARAT</span>
+            <h3>&#220;cret ve hesap &#246;r&#289;nt;&#252;leme</h3>
+            <p>Bir ki&#351;i veya hesab&#305;n a&#231;&#305;k kaynaklarda neye ba&#287;land&#305;&#287;&#305;n&#305; &#246;l&#252;&#287;&#252;n: ger&#231;ek kimlik, kamusal kay&#305;tl&#305;r, payla&#351;&#305;m al&#305;kanl&#305;klar&#305; ve <strong>do&#287;rulanm&#305;&#351;</strong> ilgi alanlar&#305;.</p>
+            <ul class="scope-list">
+              <li>Yap&#305;yoruz: a&#231;&#305;k kaynak taramas&#305;, kaynak URL + tarih ile kay&#305;t</li>
+              <li>Yapm&#305;yoruz: kapal&#305; hesap i&#231;eri&#287;i, &#350;ifre, gizli sohbet</li>
+            </ul>
           </article>
 
-          <!-- KONSOL 02 -->
-          <article class="console-terminal" id="console-radar">
-            <div class="console-topbar">
-              <span class="console-id">KONSOL 02 // GÜVENİLİRLİK</span>
-              <span class="console-badge">RİSK & BOT RADARI</span>
-            </div>
-            <h3>Kişi Geçmişi & Risk Radarı</h3>
-            <p class="console-tagline">Kiminle masadasınız? Ortaklık, evlilik, iş öncesi maske testi.</p>
-            <p>Şahsın sahnelediği vitrin ile sızan gerçeklik arasındaki farkı ölçün. Sahte takipçiler, bot ağları, paylaşım saatlerinden sirkadiyen uyku/lokasyon ritmi ve geçmiş tutarlılık skoru.</p>
-            
-            <form class="console-input-row" onsubmit="handleConsoleSubmit(event, 'radar')">
-              <input type="text" class="console-input" id="input-radar" placeholder="Örn: İsim Soyisim veya Kurum..." required>
-              <button type="submit" class="console-btn">RADARI ÇALIŞTIR ↗</button>
-            </form>
+          <article class="service-card">
+            <span class="service-tag">Hizmet 02 &#183; G&#220;VEN&#304;L&#304;R&#304;K</span>
+            <h3>Ki&#351;i ge&#231;mi&#351;i ve risk radar&#305;</h3>
+            <p>Bir ki&#351;nin g&#246;sterdi&#287;i ya&#351;am ile kay&#305;tlardaki ger&#231;ek aras&#305;ndaki fark&#305; &#246;l&#252;&#287;&#252;yoruz: sahte takip&#231;iler, bot a&#287;lar&#305;, tutars&#305;z zamanlama ve kimlik tutarl&#305;l&#305;&#287;&#305; skoru.</p>
+            <ul class="scope-list">
+              <li>Yap&#305;yoruz: bot/sahte takip&#231;i ayr&#305;&#305;m&#305;, &#231;apraz kaynak do&#287;rulama</li>
+              <li>&#352;artla yap&#305;yoruz: sonu&#231; bilirki&#351;i takdirine tabidir, kesin h&#252;k&#252;m de&#287;il</li>
+            </ul>
           </article>
 
-          <!-- KONSOL 03 -->
-          <article class="console-terminal" id="console-purge">
-            <div class="console-topbar">
-              <span class="console-id">KONSOL 03 // SİLME</span>
-              <span class="console-badge">PROTOKOL 02: KÜL</span>
-            </div>
-            <h3>Dijital Kül: İzi Silme & Unutulma</h3>
-            <p class="console-tagline">Kendi bütün varlığınızı internetten tamamen silmek.</p>
-            <p>Eski forum kayıtları, sızıntı veritabanları, yanıltıcı haberler, unutulmuş profiller ve arama motorlarındaki istenmeyen izler. Sihirle değil; KVKK/GDPR, resmi arama motoru dizinden çıkarma ve teknik kanallarla kaynağından söndürülür.</p>
-            
-            <form class="console-input-row" onsubmit="handleConsoleSubmit(event, 'purge')">
-              <input type="text" class="console-input" id="input-purge" placeholder="Örn: Kaldırılacak link, ad-soyad, eski kullanıcı adı..." required>
-              <button type="submit" class="console-btn">KÜL PROTOKOLÜ BAŞLAT ↗</button>
-            </form>
+          <article class="service-card">
+            <span class="service-tag">Hizmet 03 &#183; K&#220;L</span>
+            <h3>Dijital iz silme ve unutulma</h3>
+            <p>Eski forum kay&#305;tlar&#305;, s&#305;z&#305;nt&#305; havuzlar&#305;, yan&#305;lt&#305;c&#305; haberler ve arama motorlar&#305;ndaki istenmeyen kay&#305;tlar&#305; <strong>kayna&#305;&#287;&#305;nda</strong> kald&#305;r&#305;yoruz: KVKK/GDPR ba&#351;vurular&#305;, i&#231;erik sa&#287;lay&#305;c&#305; bildirimleri ve dizinden &#231;&#305;karma talepleri.</p>
+            <ul class="scope-list">
+              <li>Yap&#305;yoruz: dilek&#231;e haz&#305;rlama, takip, sonu&#231; do&#287;rulama</li>
+              <li>Yapm&#305;yoruz: "an&#305;nda silindi" vaadi &#8212; kaynak teyit edilmeden temiz say&#305;lmaz</li>
+            </ul>
           </article>
 
-          <!-- KONSOL 04 -->
-          <article class="console-terminal" id="console-rebuild">
-            <div class="console-topbar">
-              <span class="console-id">KONSOL 04 // İNŞA</span>
-              <span class="console-badge">PROTOKOL 03: SEDEF</span>
-            </div>
-            <h3>Dijital Sedef: Yeni Kişilik İnşası</h3>
-            <p class="console-tagline">Yeni bir insan olmak, geçmişi arkada bırakıp itibar zırhı kurmak.</p>
-            <p>İnternette arandığınızda hakkınızda yalnızca saygın, güçlü, doğru ve gelecekteki hedefinize uygun kayıtların çıkmasını sağlayın. Dışarıdan gelecek iftira ve itibar suikastlerine karşı doğal sedef kalkanı örülür.</p>
-            
-            <form class="console-input-row" onsubmit="handleConsoleSubmit(event, 'rebuild')">
-              <input type="text" class="console-input" id="input-rebuild" placeholder="Örn: Hedef kimlik vizyonu, sektör veya yeni ad..." required>
-              <button type="submit" class="console-btn">SEDEF KALKANINI ÖR ↗</button>
-            </form>
+          <article class="service-card">
+            <span class="service-tag">Hizmet 04 &#183; SEDEF</span>
+            <h3>&#304;tibar&#305;n yeniden kurulmas&#305;</h3>
+            <p>Arand&#305;&#287;&#305;n&#305;zda hakk&#305;n&#305;zda yaln&#305;zca sayg&#305;n, do&#287;ru ve hedefinize uygun kay&#305;tlar&#305;n &#231;&#305;kmas&#305; i&#231;in kendi kontrol&#252;n&#252;zdeki resm&#304;i kanallardan kay&#305;t in&#351;a ediyoruz. Sahte kimlik kurmuyoruz; mevcut kimli&#287;inizi g&#252;&#231;clendirip belgeliyoruz.</p>
+            <ul class="scope-list">
+              <li>Yap&#305;yoruz: i&#231;erik ve arama motoru g&#246;r&#252;n&#252;rl&#252;&#287;&#252; y&#246;netimi</li>
+              <li>Yapm&#305;yoruz: sahte hesap, sahte yorum, gizli &#246;rg&#252;tme</li>
+            </ul>
           </article>
+        </div>
 
+        <p class="plain-note">
+          Bu d&#246;rt hizmeti <strong>tek seferlik inceleme</strong> olarak da alabilirsiniz; s&#252;rekli takip paketleri s&#246;n&#252;rl&#305; &#231;al&#305;&#351;&#305;yor.
+          Fiyat ve kapsam, 30 dakikal&#305;k &#246;n g&#246;r&#361;&#351;me sonras&#305; yaz&#305;l&#305; olarak teyit edilir.
+        </p>
+      </div>
+    </section>
+
+    <section class="plain-section alt" id="nasil">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">&#10022; NAS&#304;L &#199;ALI&#350;YORUZ &#10022;</p>
+          <h2 class="section-title">D&#246;rt ad&#305;m, tek teslim</h2>
+          <p class="section-desc">Her vaka ayn&#305; d&#246;rt ad&#305;mdan ge&#231;er ve teslim, bulgu ile kan&#305;t&#305;n ayr&#305; ayr&#305; verildi&#287;i bir dosyayla biter.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step-card">
+            <span class="step-n">01</span>
+            <h3>Kapsam&#305; yaz&#305;ya ge&#231;ir</h3>
+            <p>Hangi soru, hangi b&#246;l&#252;m, ne kadar derinlik, hangi teslim tarihi. Tek sayfa, teyitli.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-n">02</span>
+            <h3>A&#231;&#305;k kaynak tara</h3>
+            <p>Yaln&#305;zca eri&#351;ilebilir a&#231;&#305;k kaynaklar. Her bulgu URL ve zaman damgas&#305;yla kaydedilir.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-n">03</span>
+            <h3>&#231;apraz do&#287;rula</h3>
+            <p>Bir bulgu, ba&#287;&#305;ms&#305;z ikinci bir kaynakla teyit edilmeden rapora girmez. Tek kaynakl&#305; iddialar ayr&#305; olarak &#303;aretlenir.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-n">04</span>
+            <h3>Kan&#305;tla teslim et</h3>
+            <p>Her bulgu: ekran g&#246;r&#252;nt&#252;s&#252; + URL + zaman damgas&#305; + SHA-256 &#246;zeti. Rapor, kan&#305;t klas&#246;r&#252; ve "ne anl&#305;yor" yorumu ayr&#305; b&#246;l&#252;mlerde.</p>
+          </li>
+        </ol>
+
+        <div class="chain-note">
+          <strong>Kan&#305;t zinciri:</strong> toplanan her &#252;r&#252;n tek bir klas&#246;rde, s&#305;ral&#305; numaras&#305;yla ve hash&#305;leriyle saklan&#305;r.
+          Teslimden sonra <span class="slot" data-slot="saklama-suresi">[&#252; ay]</span> saklan&#305;r, sonra imha edilir. &#304;stek h&#226;linde teslim &#246;ncesi <strong>&#252;cret &#246;n &#246;deme</strong> al&#305;n&#305;r.
         </div>
       </div>
     </section>
 
-    <!-- LIVE TERMINAL SIMULATOR -->
-    <section class="terminal-section" id="terminal-section">
+    <section class="plain-section" id="protokoller">
       <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">&#10022; &#220;Ç RET PROTOKOL &#10022;</p>
+          <h2 class="section-title">&#304;Z &#183; K&#220;L &#183; SEDEF</h2>
+          <p class="section-desc">Her vaka bu &#252; kat&#305;dan ge&#231;er. Sihir, tahmin veya "bilir ki&#351;i" vaadi yok; kaynak, &#246;l&#231;&#252;m ve kan&#305;t vard&#305;r.</p>
+        </div>
+
+        <div class="protocol-grid">
+          <article class="protocol-card">
+            <span class="protocol-code">PROTOKOL 01</span>
+            <h3>&#304;Z &#8212; Haritala ve do&#287;rula</h3>
+            <p>Arama motorlar&#305;, resm&#304; siciller, kamusal kay&#305;tlar ve a&#231;&#305;k platformlardaki veriler URL ve eri&#351;im tarihiyle &#231;&#305;kar&#305;l&#305;r. Benzerlik tek ba&#351;&#305;ms&#305;z say&#305;lmaz.</p>
+          </article>
+          <article class="protocol-card">
+            <span class="protocol-code">PROTOKOL 02</span>
+            <h3>K&#220;L &#8212; Kayna&#305;&#287;&#305;nda d&#252;zelt</h3>
+            <p>Hatal&#305; veya bayat veriler hukuki ve teknik kanallarla (KVKK/GDPR, i&#231;erik sa&#287;lay&#305;c&#305;, arama motoru kald&#305;rma) kayna&#305;&#287;&#305;nda d&#252;zeltilir. Talep g&#246;nderilmi&#351; olmas&#305; temizlik say&#305;lmaz.</p>
+          </article>
+          <article class="protocol-card">
+            <span class="protocol-code">PROTOKOL 03</span>
+            <h3>SEDEF &#8212; &#304;tibar&#305; yeniden kur</h3>
+            <p>Kendi kontrol&#252;n&#252;zdeki resm&#304;i kanallarda do&#287;ru ve eksiksiz bilgi in&#351;a edilerek gelecekteki itibar sald&#305;r&#305;lar&#305;na kar&#305; kal&#305;c&#305; bir z&#305;rh olu&#351;turulur. Sahte kimlik kurulmaz.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="plain-section alt" id="etik">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">&#10022; ET&#304;K &#350;APKA &#10022;</p>
+          <h2 class="section-title">Ne yap&#305;yoruz, neyi asla yapm&#305;yoruz</h2>
+          <p class="section-desc">Bu liste operasyonlar&#305;m&#305;z&#305;n &#231;ekindir. S&#246;zle&#351;meden &#246;nce de, teslimden sonra da ayn&#305; &#8212; k&#305;rm&#305;z&#305; &#231;izgi hi&#231;bir zaman g&#246;r&#252;&#351;mez.</p>
+        </div>
+
+        <div class="hat-grid">
+          <div class="hat-card hat-green">
+            <h3><span class="hat-dot"></span>Ye&#351;il &#8212; yapt&#305;&#287;&#305;m&#305;z</h3>
+            <ul>
+              <li>A&#231;&#305;k kaynak tarama</li>
+              <li>KVKK ba&#351;vuru dilek&#231;esi haz&#305;rlama</li>
+              <li>&#304;erik silme talebi haz&#305;rlama</li>
+              <li>Arama motoru dizininden &#231;&#305;karma</li>
+              <li>Itibar i&#231;eri&#287;i ve arama motoru g&#246;r&#252;n&#252;rl&#252;&#287;&#252;</li>
+              <li>Ki&#351;i ve &#351;irket &#246;n ara&#351;t&#305;rmas&#305;</li>
+              <li>Kan&#305;t dosyas&#305; haz&#305;rlama</li>
+            </ul>
+          </div>
+          <div class="hat-card hat-amber">
+            <h3><span class="hat-dot"></span>Sar&#305; &#8212; &#351;artla yapt&#305;&#287;&#305;m&#305;z</h3>
+            <ul>
+              <li>Kapal&#305; hesap: yaln&#305;zca g&#246;r&#252;n&#252;r k&#305;s&#305;m&#305;</li>
+              <li>S&#305;z&#305;nt&#305; veri taban&#305;: orijinal kaynak de&#287;il</li>
+              <li>Mahkemede delil: bilirki&#351;i takdirine ba&#287;&#305;</li>
+              <li>Tam silinme: kayna&#305;&#287;&#305;na g&#246;re de&#287;&#351;ir</li>
+              <li>Yapay zek&#226;: karar verici de&#287;il, h&#305;zland&#305;r&#305;c&#305;</li>
+            </ul>
+          </div>
+          <div class="hat-card hat-red">
+            <h3><span class="hat-dot"></span>K&#305;rm&#305;z&#305; &#8212; asla yapm&#305;yoruz</h3>
+            <ul>
+              <li>Şifre k&#305;rma</li>
+              <li>Gizli hesaplara s&#305;zma</li>
+              <li>Kapal&#305; profillere eri&#351;im</li>
+              <li>%100 silinme vaadi</li>
+              <li>Kesin sonu&#231; garantisi</li>
+              <li>"Herkesi buluruz" iddias&#305;</li>
+              <li>Sahte yorum, sahte hesap, gizli &#246;rg&#252;tme</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="boundary-box">
+          <h3>&#220;c k&#305;rm&#305;z&#305; &#231;izgi: 18 ya&#351; alt&#305;</h3>
+          <p>18 ya&#351;&#305;n&#305;n alt&#305;ndaki hi&#231;bir ki&#351;i ara&#351;t&#305;rma konusu olamaz; foto&#287;raf, hesap ve kimlik bilgileri sisteme giremez. <strong>Tek istisna: adli kay&#305;p vakalar&#305;</strong> &#8212; bu durumda durum, resm&#304; makam &#231;er&#231;si &#252;zerinden ve kay&#305;t alt&#305;nda y&#252;r&#252;t&#252;l&#252;r.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="plain-section" id="kapsam">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">&#10022; KAPSAM &#10022;</p>
+          <h2 class="section-title">Neyi kapsam d&#305;&#351;&#305; say&#305;yoruz</h2>
+          <p class="section-desc">A&#231;&#305;&#287;k kaynak &#8212; herkesin g&#246;rebildi&#287;i bilgi. &#304;leride "bunu da yapabilir miyiz?" sorusu gelirse, cevap a&#351;a&#287;&#305;daki listedir.</p>
+        </div>
+
+        <div class="scope-grid">
+          <div class="scope-col scope-out">
+            <h3>Bu i&#351;leri yapm&#305;yoruz</h3>
+            <ul>
+              <li>Kapal&#305; hesap i&#231;eri&#287;i (mesaj, foto&#287;raf, ar&#351;iv)</li>
+              <li>&#350;ifre k&#305;rma, kimlik av&#305; veya ele ge&#351;irme</li>
+              <li>&#214;cretli veya kayna&#305;&#287;&#305; belirsiz veri tabanlar&#305;n&#305;n aranmas&#305;</li>
+              <li>Yurt d&#305;&#351;&#305; sicil kay&#305;tlar&#305;n&#305;n silinmesi</li>
+              <li>18 ya&#351; alt&#305; ki&#351;ilerin her t&#252;rl&#252; ara&#351;t&#305;rmas&#305;</li>
+              <li>Ma&#231;aza d&#305;&#351;&#305; ba&#351;vurular&#305; ve hukuki m&#252;&#351;avirlik</li>
+              <li>Do&#287;rudan geri &#231;ekme, tehdit, iftira</li>
+              <li>Sahte yorum ve sahte hesap yaz&#305;m&#305;</li>
+            </ul>
+          </div>
+          <div class="scope-col scope-in">
+            <h3>Bu i&#351;leri yap&#305;yoruz</h3>
+            <ul>
+              <li>Arama motoru sonu&#231;lar&#305; ve herkese a&#231;&#305;k dizinler</li>
+              <li>Resm&#304; sicil ve kamu kay&#305;tlar&#305; (kar&#305;&#351;&#305;k)</li>
+              <li>A&#231;&#305;k sosyal medya profilleri ve g&#246;r&#252;n&#252;r i&#231;erik</li>
+              <li>Forum, haber ve i&#231;erik sitelerindeki kay&#305;tlar</li>
+              <li>Bot, sahte takip&#231;i ve tutars&#305;zl&#305;k &#246;l&#231;&#252;m&#252;</li>
+              <li>KVKK/GDPR ba&#351;vuru ve kald&#305;rma dilek&#231;eleri</li>
+              <li>Resm&#304; kanallarda itibar i&#231;eri&#287;i haz&#305;rlama</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="plain-note">
+          Kapsam d&#305;&#351;&#305; bir kalem &#231;&#305;k&#305;nda talebe d&#246;n&#252;&#351;&#252;rse bunu <strong>ayr&#305; bir paket</strong> olarak fiyatland&#305;r&#305;r&#305;z &#8212; bedava yapm&#305;yoruz.
+          &#304;lk m&#252;&#351;teride kapsam&#305; geni&#351; tutmak yerine dar tutuyoruz: temiz teslim, izinli referans.
+        </p>
+      </div>
+    </section>
+
+    <section class="plain-section alt" id="fiyat">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">&#10022; F&#304;YAT &#10022;</p>
+          <h2 class="section-title">Paketler ve &#252;cret</h2>
+          <p class="section-desc">Saatlik belirsiz i&#351; yapm&#305;yoruz. Her paket i&#231;in ne yap&#305;ld&#305;&#287;&#305;, ne kadar s&#252;rd&#252;&#287;&#252; ve ne teslim edilece&#287;i yaz&#305;l&#305;d&#305;r.</p>
+        </div>
+
+        <div class="price-grid">
+          <div class="price-card">
+            <h3>Pilot &#183; Tek konu</h3>
+            <p class="price-desc">Tek bir soru &#252;zerine odaklanan, k&#305;sa &#246;n ara&#351;t&#305;rma.</p>
+            <p class="price-value"><span class="slot" data-slot="fiyat-pilot">[&#220;cret]</span></p>
+            <ul class="scope-list">
+              <li>1 konu, 1 hafta s&#252;re</li>
+              <li>Tek sayfa bulgu &#246;zeti + kan&#305;t klas&#246;r&#252;</li>
+              <li>1 d&#252;zeltme turu</li>
+            </ul>
+          </div>
+          <div class="price-card featured">
+            <h3>&#304;zel &#183; Tam tarama</h3>
+            <p class="price-desc">Kurum veya ki&#351;i i&#231;in a&#231;&#305;k kaynak taramas&#305; ve itibar in&#351;&#305;s&#305;.</p>
+            <p class="price-value"><span class="slot" data-slot="fiyat-ozel">[&#220;cret]</span></p>
+            <ul class="scope-list">
+              <li>Yaz&#305;l&#305; kapsam ve teslim s&#246;zle&#351;mesi</li>
+              <li>Tam bulgu + kan&#305;t + yorum b&#246;l&#252;mleri</li>
+              <li>K&#220;L/SEDEF uygulama deste&#287;i</li>
+              <li>1 d&#252;zeltme turu</li>
+            </ul>
+          </div>
+          <div class="price-card">
+            <h3>S&#252;rekli &#183; Takip</h3>
+            <p class="price-desc">D&#252;zenli aral&#305;klarla tekrarlanan tarama ve itibar bak&#305;m&#305;.</p>
+            <p class="price-value"><span class="slot" data-slot="fiyat-surekli">[ayl&#305;k &#220;cret]</span></p>
+            <ul class="scope-list">
+              <li>Ayl&#305;k tarama ve de&#287;&#351;im raporu</li>
+              <li>Kald&#305;rma takibi</li>
+              <li>Yeni kay&#305;t uyar&#305;s&#305;</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="plain-note">
+          &#220;cretlere KDV d&#305;hildir. &#214;n &#246;deme &#246;deme plan&#305;n&#305;n en az yar&#305;s&#305; al&#305;n&#305;r; &#246;deme, teslim plan&#305;n&#305;n ba&#351;lam&#305;nda al&#305;n&#305;r.
+        </p>
+      </div>
+    </section>
+
+    <section class="plain-section" id="kvkk">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">&#10022; K&#220;VKK &#10022;</p>
+          <h2 class="section-title">Verileri nas&#305;l i&#351;liyoruz</h2>
+          <p class="section-desc">Bu &#231;al&#305;&#351;ma, ba&#351;vuru haz&#305;rlama faaliyetiyle s&#305;n&#305;rl&#305;d&#305;r &#8212; ki&#351;sel veri toplama faaliyeti de&#287;il. Y&#246;netmelik ve ayd&#305;nlatma metnine <a href="/kvkk-aydinlatma.html">buradan</a> ula&#351;&#305;labilirsiniz.</p>
+        </div>
+
+        <div class="kvkk-grid">
+          <div class="kvkk-card">
+            <h3>Ne topluyoruz</h3>
+            <p>Vasan&#305;n bize verdi&#287;i soru, ad, link ve ileti&#351;im bilgisi. A&#231;&#305;k kaynaklardan derlenen bulgular.</p>
+          </div>
+          <div class="kvkk-card">
+            <h3>Neyi toplam&#305;yoruz</h3>
+            <p>&#214;zel hayat&#305;n&#305;zla ilgili olmayan, a&#231;&#305;k kaynak olmayan hi&#231;bir veri. &#350;ifre, gizli hesap, kapal&#305; ileti&#351;im yok.</p>
+          </div>
+          <div class="kvkk-card">
+            <h3>Ne kadar s&#252;re sakl&#305;yoruz</h3>
+            <p>Teslimden sonra <span class="slot" data-slot="saklama-suresi">[&#252; ay]</span> saklar&#305;z, sonra imha ederiz. Talep ederseniz daha k&#305;sa s&#252;re.</p>
+          </div>
+          <div class="kvkk-card">
+            <h3>&#220;&#231;nc&#252; ki&#351;i ara&#351;t&#305;rmas&#305;</h3>
+            <p>Bir &#252;&#231;nc&#252; ki&#351;i hakk&#305;nda ara&#351;t&#305;rma talebi, <strong>a&#231;&#305;k r&#305;za</strong> al&#305;nmas&#305;yla &#246;n&#252;s&#252; gelir. R&#305;za olmazsa i&#351; yap&#305;lmaz.</p>
+          </div>
+        </div>
+
+        <div class="consent-box">
+          <h3>&#220;nc&#252; ki&#351;i ara&#351;t&#305;rmas&#305; i&#231;in a&#231;&#305;k r&#305;za</h3>
+          <p>A&#231;&#305;k r&#305;za formu, hizmet s&#246;zle&#351;mesi ve ayd&#305;nlatma metni talep edildi&#287;i anda e-posta ile iletilir. Onays&#305;z olmadan &#252;&#231;nc&#305; taraf ara&#351;t&#305;rmas&#305; <strong>ba&#351;lamaz</strong>.</p>
+          <p class="small">Yasal dayanak: KVKK m.11 (unutulma hakk&#305;), m.5/2 (genel nitelikteki yasaklar), m.10 (kay&#305;t y&#246;netimi); AYM unutulma hakk&#305; kararlar&#305;.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="plain-section alt" id="iletisim">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">&#10022; &#304;LET&#304;&#350;&#304;M &#10022;</p>
+          <h2 class="section-title">Konu&#351;al&#305;m</h2>
+          <p class="section-desc">&#304;lk ad&#305;m 30 dakikal&#305;k bir &#246;n g&#246;r&#361;&#351;me: kim oldu&#287;unuzu, hangi karar&#305; i&#231;in hangi bilgiye ihtiya&#231; duydu&#287;unuzu netle&#351;tiriyoruz. Sonra tek sayfal&#305;k yaz&#305;l&#305; kapsam teyit geliyor.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Do&#287;rudan yaz&#305;n</h3>
+            <p class="contact-line"><span class="slot" data-slot="e-posta">[e-posta adresi]</span></p>
+            <p class="contact-line"><span class="slot" data-slot="telefon">[telefon / WhatsApp]</span></p>
+            <p class="contact-line"><span class="slot" data-slot="calisma-saatleri">[çalışma saatleri]</span></p>
+            <p class="small">Acil konular i&#231;in telefon; yaz&#305;l&#305; istekler i&#231;in e-posta. Yan&#305;t s&#252;resi: ayn&#305; i&#351; g&#252;n&#252; i&#231;inde.</p>
+          </div>
+
+          <form class="contact-card contact-form" id="contact-form" data-contact-email="[E-POSTA ADRESI]">
+            <h3>&#304;stal&#233;y&#305; g&#246;nder</h3>
+            <p class="small">Form ilet&#305;şim uygulamas&#305;n&#305; a&#231;&#305;r. G&#246;nder butonu e-posta uygulamas&#305;n&#305; doldurur; mesaj&#305;n&#305;z &#246;nce siz g&#246;r&#252;p g&#246;nderebilirsiniz.</p>
+            <div class="field">
+              <label for="c-name">Ad&#305;n&#305;z</label>
+              <input type="text" id="c-name" name="name" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="c-email">E-posta</label>
+              <input type="email" id="c-email" name="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="c-topic">Konu</label>
+              <select id="c-topic" name="topic">
+                <option>Hedef / ki&#351;i &#246;n ara&#351;t&#305;rmas&#305;</option>
+                <option>Risk ve bot analizi</option>
+                <option>Dijital iz silme (K&#220;L)</option>
+                <option>&#304;tibar in&#351;&#305;s&#305; (SEDEF)</option>
+                <option>Bas&#305;n ve kurumsal</option>
+                <option>Di&#287;er</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="c-msg">K&#305;sa a&#231;&#305;klama</label>
+              <textarea id="c-msg" name="message" rows="4" placeholder="Hangi soruyu yan&#305;tlamak istiyorsunuz?"></textarea>
+            </div>
+            <label class="consent-check">
+              <input type="checkbox" id="c-consent" required>
+              <span>KVKK ayd&#305;nl&#305;rma metnini okudum, a&#231;&#305;k r&#305;za veriyorum. <a href="/kvkk-aydinlatma.html" target="_blank" rel="noopener">Ayd&#305;nl&#305;rma metni</a></span>
+            </label>
+            <button type="submit" class="console-btn">&#304;LET&#304;&#350;&#304;M&#304; HAZIRLA</button>
+            <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="plain-section" id="demo">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">&#10022; G&#214;STER&#304;M &#10022;</p>
+          <h2 class="section-title">Nas&#305;l &#231;&#246;ktu&#287;unuzu g&#246;r&#252;n</h2>
+          <p class="section-desc">A&#351;a&#287;&#305;daki terminal bir <strong>sim&#252;lasyondur</strong>: ger&#231;ek tarama yap&#305;lmaz, veri toplanmaz, hi&#231;bir yere g&#246;nderilmez. Sadece teslim bi&#231;imini g&#246;sterir.</p>
+        </div>
+
         <div class="terminal-frame">
           <div class="terminal-header">
             <div class="terminal-dots">
-              <span class="dot dot-red"></span>
-              <span class="dot dot-amber"></span>
-              <span class="dot dot-green"></span>
+              <span class="dot dot-red"></span><span class="dot dot-amber"></span><span class="dot dot-green"></span>
             </div>
-            <div class="terminal-title">PINEAL EPİFİZ // GÖZLEMEVİ ADLİ CANLI KONSOLU</div>
-            <div class="terminal-status"><span class="pulse-live"></span> CANLI SİSTEM</div>
+            <div class="terminal-title">PINEAL EP&#304;F&#304;Z &#183; G&#214;STER&#304;M KONSOLU</div>
+            <div class="terminal-status"><span class="pulse-live"></span> DEMO MODU</div>
           </div>
           <div class="terminal-body" id="terminal-screen">
-            <p class="term-line term-dim">--- ATLAS EPİFİZ GÖZLEMEVİ OPERATÖR ARAYÜZÜ v3.0 ---</p>
-            <p class="term-line term-brass">✦ Çekirdek Durumu: 12 Saha Ajanı Hazır | 7 Dalga Motoru Senkronize | Epifiz Gözü Açık</p>
-            <p class="term-line term-dim">✦ Yukarıdaki konsollardan bir hedef girin veya aşağıdaki hızlı testleri başlatın:</p>
+            <p class="term-line term-dim">--- DEMO &#183; GER&#199;EK TARAMA YAPILMAZ, VER&#304; TOPLANMAZ ---</p>
+            <p class="term-line term-brass">&#10022; &#199;ekirdek durumu: 14 g&#246;rev ajan&#305; + 1 yorumlay&#305;c&#305; haz&#305;r | 7 dalga motoru | Epifiz g&#246;z&#252; a&#231;&#305;k</p>
+            <p class="term-line term-dim">&#10022; Bir senaryo se&#231;in:</p>
             <div class="term-presets">
-              <button type="button" class="term-preset-btn" onclick="runPresetSim('target')">[TEST 01] Hedef Hesap İstihbarat Simülasyonu</button>
-              <button type="button" class="term-preset-btn" onclick="runPresetSim('radar')">[TEST 02] Adli Risk & Sirkadiyen Ritim Analizi</button>
-              <button type="button" class="term-preset-btn" onclick="runPresetSim('purge')">[TEST 03] Protokol 02 (KÜL) Silme Haritalaması</button>
-              <button type="button" class="term-preset-btn" onclick="runPresetSim('rebuild')">[TEST 04] Protokol 03 (SEDEF) İtibar Zırhı İnşası</button>
+              <button type="button" class="term-preset-btn" data-demo="target">[DEMO 01] Hedef ve hesap istihbarat&#305;</button>
+              <button type="button" class="term-preset-btn" data-demo="radar">[DEMO 02] Risk ve bot analizi</button>
+              <button type="button" class="term-preset-btn" data-demo="purge">[DEMO 03] K&#220;L &#8212; silme haritalamas&#305;</button>
+              <button type="button" class="term-preset-btn" data-demo="rebuild">[DEMO 04] SEDEF &#8212; itibar in&#351;&#305;s&#305;</button>
             </div>
             <div id="term-output"></div>
           </div>
@@ -230,133 +496,62 @@
       </div>
     </section>
 
-    <!-- THREE PROTOCOLS -->
-    <section class="protocols-section" id="protocols">
+    <section class="plain-section alt" id="sss">
       <div class="container">
-        
         <div class="section-head">
-          <p class="section-kicker">✦ BİLİMSEL VE ADLİ METODOLOJİ ✦</p>
-          <h2 class="section-title">Üç Temel Protokol: <span>İZ · KÜL · SEDEF</span></h2>
-          <p class="section-desc">Her vaka bu 3 katı protokolle ele alınır. Falcılık, boş vaat ya da hacker safsatası yoktur; matematik, kaynak ve kanıt zinciri vardır.</p>
-        </div>
-
-        <div class="protocols-triad">
-          
-          <article class="protocol-monolith">
-            <span class="proto-glyph">🔍</span>
-            <span class="proto-role">PROTOKOL 01 // HARİTA & DOĞRULAMA</span>
-            <h4>PROTOKOL 01: İZ</h4>
-            <p><strong>Açık Kaynakları Görün:</strong> İster bir hedefi çözün, ister kendi dijital izinizi haritalandırın. Arama motorları, siciller, forumlar ve sosyal platformlardaki kayıtlar URL ve zaman damgasıyla ortaya dökülür.</p>
-          </article>
-
-          <article class="protocol-monolith">
-            <span class="proto-glyph">🔥</span>
-            <span class="proto-role">PROTOKOL 02 // DÜZELTME & SİLME</span>
-            <h4>PROTOKOL 02: KÜL</h4>
-            <p><strong>Kaynağında Söndürün:</strong> Hatalı, yanıltıcı veya geçmişte kalmış veriler sihirle değil; hukuki ve teknik kanallarla (KVKK/GDPR, içerik kaldırıcı ve dizinden düşürme) kökünden kaldırılır.</p>
-          </article>
-
-          <article class="protocol-monolith">
-            <span class="proto-glyph">🐚</span>
-            <span class="proto-role">PROTOKOL 03 // GÜÇLENDİRME & YENİDEN İNŞA</span>
-            <h4>PROTOKOL 03: SEDEF</h4>
-            <p><strong>Yeni Kimliğinizi Zırhlayın:</strong> Geçmişi arkada bırakıp yeni bir insan olmak isteyenler için doğru, saygın ve sarsılmaz bir itibar kalkanı inşa edilir. Gelecekteki itibar saldırıları bu kabuğa çarpar.</p>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- CONSTITUTION & RED LINES -->
-    <section class="constitution-section" id="constitution">
-      <div class="container">
-        
-        <div class="section-head">
-          <p class="section-kicker">✦ PİRİNÇ PLAKALAR // ETİK VE TEKNİK ANAYASA ✦</p>
-          <h2 class="section-title">Neyi Yaparız, <span>Neyi Asla Yapmayız?</span></h2>
-          <p class="section-desc">Korsanlık veya boş iddialar değil; saf açık kaynak istihbaratı ve kanıtlanabilir matematik.</p>
-        </div>
-
-        <div class="constitution-grid">
-          
-          <div class="plaque-box">
-            <strong>01. %100 Açık Kaynak & Yasal Zemin</strong>
-            <p>Şifre kırma, gizli hesap hackleme, cihazlara sızma gibi korsanlık yöntemleri uygulanmaz. Yalnızca herkesin görebileceği açık kaynaklar (OSINT) adli matematik ve derin korelasyonla incelenir.</p>
-          </div>
-
-          <div class="plaque-box">
-            <strong>02. Epistemik Dürüstlük</strong>
-            <p>Veri yoksa sistem "bilmiyorum" der. Asla tahminde bulunmaz, halüsinasyon görmez. Her tespit bağımsız ikinci bir kaynakla teyit edilir.</p>
-          </div>
-
-          <div class="plaque-box">
-            <strong>03. Kriptografik Kanıt Zinciri</strong>
-            <p>Bulunan her ekran görüntüsü, zaman damgası ve metin SHA-256 kriptografik özetiyle mühürlenir. Mahkemede veya resmi merciide sunulabilecek adli geçerlilik taşır.</p>
-          </div>
-
-          <div class="plaque-box red-line">
-            <strong>04. TEK KIRMIZI ÇİZGİ: MinorGate</strong>
-            <p>18 yaşından küçük hiçbir çocuk araştırma konusu olamaz. Çocukların fotoğrafları, sosyal medya hesapları veya bilgileri sisteme girilemez ve taranamaz. Tek istisna adli kayıp vakalarıdır.</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="faq-section" id="faq">
-      <div class="container">
-        
-        <div class="section-head">
-          <p class="section-kicker">✦ MERAK EDİLENLER ✦</p>
-          <h2 class="section-title">Sık Sorulan <span>Sorular</span></h2>
+          <p class="section-kicker">&#10022; SIK SORULANLAR &#10022;</p>
+          <h2 class="section-title">Merak edilenler</h2>
         </div>
 
         <div class="faq-list">
           <details>
-            <summary>Bir hesabı veya kişiyi araştırdığımda elime ne geçecek?</summary>
-            <p>Hedefin tüm açık ayak izlerinden 360° derinlikte istihbarat dosyası çıkarılır: Gerçek ilgi alanları, hassasiyet ve sürtünme noktaları, paylaşım saatlerinden sirkadiyen uyku/lokasyon ritmi, bot şişirme oranı ve onunla iletişime geçtiğinizde savunmasını anında düşürecek 3 adımlı ilk temas stratejisi.</p>
+            <summary>Bir ki&#351;i hakk&#305;nda ara&#351;t&#305;rma yapt&#305;&#287;&#305;n&#305;zda ne elde ederim?</summary>
+            <p>A&#231;&#305;k kaynaklardaki kay&#305;tlar&#305;n kaynak&#305;, tarihi ve kar&#305;&#351;l&#305;kl&#305; dosyas&#305; elinize ge&#231;er. Ayr&#305;ca hangi bilginin hangi kaynaktan geldi&#287;i ve hangi bulgunun tek kaynakl&#305; kald&#305;&#287;&#305; ayr&#305;ca yaz&#305;l&#305;r. Psikolojik "zay&#305;fl&#305;k" tahminleri yap&#305;lmaz; &#231;&#305;kt&#252; bir &#246;zet rapor verilir.</p>
           </details>
-
           <details>
-            <summary>İnternetteki bütün geçmişimi silmek gerçekten mümkün mü?</summary>
-            <p>Evet. PROTOKOL 02 (KÜL) ile arama motorları, unutulmuş eski web siteleri, sızıntı listeleri ve içerik sağlayıcılar üzerinden KVKK/GDPR ve teknik bildirimlerle kalıcı temizlik süreci yürütülür. Kaynağından teyit alınmadan "silindi" denmez.</p>
+            <summary>&#304;nternetteki eski kay&#305;tlar&#305;m&#305; ger&#231;ekten silmek m&#252;mk&#252;n m&#253;?</summary>
+            <p>Her kay&#305;d&#305;n silinip silinmedi&#287;i kayna&#305;&#287;&#305;nda teyit edilir. Baz&#305; kay&#305;tlar talebe ra&#287;men kalmaya devam eder; bunu gizlemeyiz, teslimde ayr&#305; olarak listeleriz. "An&#305;nda silindi" diye bir vaadimiz yok.</p>
           </details>
-
           <details>
-            <summary>Yeni bir insan olmak / yeni kişilik inşası (SEDEF) nedir?</summary>
-            <p>Eski hayatınızı veya hakkınızdaki yıpratıcı geçmişi geride bırakmak istediğinizde, arandığınızda hakkınızda yalnızca saygın, güçlü, doğru ve hedefinize uygun başarıların çıktığı dokunulmaz bir dijital itibar zırhı örülmesidir.</p>
+            <summary>&#304;tibar in&#351;&#305;s&#305; tam olarak ne demek?</summary>
+            <p>Kendi kontrol&#252;n&#252;zdeki resm&#304;i kanallarda (kendi web siteniz, kurumsal profilleriniz, hakk&#305;n&#305;zda do&#287;ru bilgi bulunan yerler) do&#287;ru ve g&#252;ncel i&#231;erik haz&#305;rlanmas&#305;d&#305;r. Sahte hesap, sahte yorum, gizli &#246;rg&#252;tme veya sahte kimlik kurulmaz.</p>
           </details>
-
           <details>
-            <summary>Sistem şifre kırar mı veya kapalı profillere sızar mı?</summary>
-            <p>Hayır. Bu bir casus yazılım veya hack aracı değildir. Yalnızca açık kaynakları (OSINT) tarar ve matematiksel ölçümlerle çalışır. Kapalı hesaplara sızmaz, dedikodu toplamaz; her iddiasını gerçek kanıtla mühürler.</p>
+            <summary>&#350;ifre k&#305;r&#305;yor musunuz veya kapal&#305; profillere s&#305;z&#305;yor musunuz?</summary>
+            <p>Hay&#305;r. Y&#246;n&#252;zce a&#231;&#305;k kaynaklar incelenir. &#350;ifre k&#305;rma, gizli hesaplara eri&#351;im, cihaz dinleme ve benzeri y&#246;ntemler kapsam d&#305;&#351;&#305;d&#305;r.</p>
           </details>
-
           <details>
-            <summary>18 yaş altı kişileri aratabilir miyim?</summary>
-            <p>ASLA. MinorGate filtresi 18 yaşından küçük bireyler için hiçbir taramaya izin vermez. Çocukların mahremiyeti mutlak kırmızı çizgimizdir.</p>
+            <summary>18 ya&#351; alt&#305; ki&#351;ileri arayabilir miyim?</summary>
+            <p>Hay&#305;r. 18 ya&#351;&#305;n&#305;n alt&#305;ndaki hi&#263;bir ki&#351;i ara&#351;t&#305;rma konusu olamaz. Tek istisna, resm&#304; makam &#231;er&#233;si &#252;zerinden ve kay&#305;t alt&#305;nda y&#252;r&#252;t&#252;len adli kay&#305;p vakalar&#305;d&#305;r.</p>
+          </details>
+          <details>
+            <summary>Bir &#252;&#231;nc&#305; ki&#351;i hakk&#305;nda ara&#351;t&#305;rma yapt&#305;rabilir miyim?</summary>
+            <p>Evet, ancak a&#231;&#305;k r&#305;za zorunludur. R&#305;za, hizmet s&#246;zle&#351;mesi ve ayd&#305;nl&#305;rma metniyle birlikte istenir; onays&#305;z olmadan bu t&#252;r i&#351;ler yap&#305;lmaz.</p>
+          </details>
+          <details>
+            <summary>&#220;cret nas&#305;l belirleniyor?</summary>
+            <p>S&#246;zle&#351;me &#246;ncesi tek sayfal&#305;k yaz&#305;l&#305; kapsam: hangi soru, hangi b&#246;l&#252;m, ne kadar s&#252;re, ne teslim. &#220;cret bu kapsama g&#246;re sabit yaz&#305;l&#305;r &#8212; saatlik belirsiz i&#351; yoktur.</p>
           </details>
         </div>
-
       </div>
     </section>
-
   </main>
 
-  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <strong>ATLAS EPİFİZ // PINEAL OBSERVATORY</strong>
-        <p>Dijital Maruz Kalma Zekası, Hedef İstihbaratı ve İtibar Zırhı</p>
+        <strong>ATLAS EP&#304;F&#304;Z &#183; PINEAL OBSERVATORY</strong>
+        <p>A&#231;&#305;k kaynak istihbarat&#305; ve dijital itibar temizli&#287;i</p>
       </div>
       <div class="footer-links">
-        <span>İZ ✦ KÜL ✦ SEDEF</span>
+        <a href="/basin-kiti.html">Bas&#305;n kiti</a>
+        <a href="/kvkk-aydinlatma.html">KVKK ayd&#305;nl&#305;rma metni</a>
+        <a href="https://github.com/AppleCurse/pineal-epifiz" target="_blank" rel="noopener">Pineal Epifiz (GitHub)</a>
       </div>
     </div>
     <div class="container footer-copy">
-      © <span id="current-year">2026</span> ATLAS PINEAL · Gücünü <a href="https://github.com/AppleCurse/pineal-epifiz" target="_blank" rel="noopener" style="color:var(--brass-bright);">Pineal Epifiz</a> çekirdeğinden alır.
+      &copy; <span id="current-year">2026</span> Atlas Pineal &#183; <span class="slot" data-slot="veri-sorumlusu">[veri sorumlusu / unvan]</span> &#183;
+      Bu site genel bilgilendirme ama&#231;&#305;l&#305; &#231;izdir. Hukuki g&#246;r&#361;&#351; veya hukuki tavsiye de&#287;ildir.
     </div>
   </footer>
 </body>
